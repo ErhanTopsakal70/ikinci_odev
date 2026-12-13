@@ -32,6 +32,7 @@ def renk_maskesi(hsv):
 
 
     kırmızı_maske = cv2.bitwise_or(kırmızı1, kırmızı2)
+    #2 farklı kırmızı değerini birbirine ekliyoruz
 
     return mavi_maske, kırmızı_maske
 
@@ -85,7 +86,8 @@ while True:
     cv2.imshow("kırmızı_pencere", kırmızı_maske)
     cv2.imshow("contour_pencere", contour_pencere)
     #3 farklı pencere açıyoruz
-
+    
+    #hem büyük hem küçük q ile çalışsın diye 0xFF ekledik
     if cv2.waitKey(1) & 0xFF == ord("q"):
         break
 
